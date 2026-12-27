@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roomwise — Coming Soon</title>
+  <meta name="description" content="The new home of Roomwise is coming soon.">
+  <link rel="icon" href="/mark.svg">
+  <style>
+    * { box-sizing: border-box }
+    body { margin:0; color:#103f3b; font-family:system-ui,sans-serif }
+    main { position:relative; overflow:hidden; text-align:center; min-height:max(100svh, 38rem);
+      background:linear-gradient(#f9f8ef 15%,#fff1d7 48%,#ffc18a 79%); isolation:isolate }
+    header { display:flex; justify-content:center; align-items:center; gap:.35em; padding-top:5vh;
+      font-size:clamp(1.5rem,2.3vw,2.1rem); font-weight:600; letter-spacing:-.055em }
+    header img { width:1.2em }
+    section { position:absolute; top:24%; width:100%; padding:0 1rem }
+    h1 { margin:0; font:normal clamp(2rem,min(13vw,16vh),12rem)/1.1 Georgia,serif; letter-spacing:-.04em }
+    h1 span { color:#c75230 }
+    p { font-size:clamp(1rem,1.45vw,1.35rem); margin:1.2rem auto; line-height:1.5 }
+    .sun { position:absolute; left:50%; bottom:12%; transform:translateX(-50%); z-index:-2;
+      width:min(38vw,36vh); aspect-ratio:1; border-radius:50%; background:linear-gradient(#ff9958,#e85136) }
+    .hills { position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:100%; min-width:48rem; height:49%; z-index:-1 }
+    footer { position:absolute; bottom:1.8rem; width:100%; color:#f3efe0; font-size:.8125rem; letter-spacing:.055em }
+    @media(max-aspect-ratio: 4/5) { .sun { width:min(52vw,30vh); bottom:17% } section { top:26% } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="/mark.svg" alt="">Roomwise</header>
+    <section>
+      <h1>Coming soon<span>.</span></h1>
+      <p>We’re getting our new home ready.</p>
+    </section>
+    <div class="sun"></div>
+    <img class="hills" src="/hills.svg" alt="">
+    <footer>© 2026 Roomwise LLC</footer>
+  </main>
+</body>
+</html>
