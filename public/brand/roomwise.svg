@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 654 204" role="img" aria-labelledby="title">
+  <title id="title">roomwise. — pack by room. that’s wise.</title>
+  <g fill="none" stroke="#202224" stroke-width="20">
+    <path d="M10 32v77M10 67Q12 39 44 41"/>
+    <circle cx="87" cy="71" r="29.5"/>
+    <circle cx="173" cy="71" r="29.5"/>
+    <path d="M232 32v77M232 66c0-32 48-34 48-2v45M280 66c0-32 48-34 48-2v45"/>
+    <path stroke-width="19" d="M349 35l18 64h3l17-59h3l17 59h3l18-64"/>
+    <path d="M451 32v77"/>
+    <path stroke-width="17" d="M531 53C522 35 482 36 482 54s43 11 43 31c0 20-42 21-52 2"/>
+    <path stroke-width="18" d="M550 69h57c0-38-57-39-57 2 0 33 38 39 54 19"/>
+  </g>
+  <circle cx="451" cy="12" r="11.5" fill="#202224"/>
+  <circle cx="642" cy="100" r="11.5" fill="#202224"/>
+  <text x="327" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" letter-spacing="1.6" fill="#202224">pack by room. that’s wise.</text>
+  <path fill="#dc3832" d="M0 196h131v8H0z"/>
+  <path fill="#fc7624" d="M131 196h131v8H131z"/>
+  <path fill="#ffcb18" d="M262 196h131v8H262z"/>
+  <path fill="#76804c" d="M393 196h131v8H393z"/>
+  <path fill="#00a8be" d="M524 196h130v8H524z"/>
+</svg>

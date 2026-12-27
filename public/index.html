@@ -1,40 +1,346 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Roomwise — Coming Soon</title>
-  <meta name="description" content="The new home of Roomwise is coming soon.">
-  <link rel="icon" href="/mark.svg">
-  <style>
-    * { box-sizing: border-box }
-    body { margin:0; color:#103f3b; font-family:system-ui,sans-serif }
-    main { position:relative; overflow:hidden; text-align:center; min-height:max(100svh, 38rem);
-      background:linear-gradient(#f9f8ef 15%,#fff1d7 48%,#ffc18a 79%); isolation:isolate }
-    header { display:flex; justify-content:center; align-items:center; gap:.35em; padding-top:5vh;
-      font-size:clamp(1.5rem,2.3vw,2.1rem); font-weight:600; letter-spacing:-.055em }
-    header img { width:1.2em }
-    section { position:absolute; top:24%; width:100%; padding:0 1rem }
-    h1 { margin:0; font:normal clamp(2rem,min(13vw,16vh),12rem)/1.1 Georgia,serif; letter-spacing:-.04em }
-    h1 span { color:#c75230 }
-    p { font-size:clamp(1rem,1.45vw,1.35rem); margin:1.2rem auto; line-height:1.5 }
-    .sun { position:absolute; left:50%; bottom:12%; transform:translateX(-50%); z-index:-2;
-      width:min(38vw,36vh); aspect-ratio:1; border-radius:50%; background:linear-gradient(#ff9958,#e85136) }
-    .hills { position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:100%; min-width:48rem; height:49%; z-index:-1 }
-    footer { position:absolute; bottom:1.8rem; width:100%; color:#f3efe0; font-size:.8125rem; letter-spacing:.055em }
-    @media(max-aspect-ratio: 4/5) { .sun { width:min(52vw,30vh); bottom:17% } section { top:26% } }
-  </style>
-</head>
-<body>
-  <main>
-    <header><img src="/mark.svg" alt="">Roomwise</header>
-    <section>
-      <h1>Coming soon<span>.</span></h1>
-      <p>We’re getting our new home ready.</p>
-    </section>
-    <div class="sun"></div>
-    <img class="hills" src="/hills.svg" alt="">
-    <footer>© 2026 Roomwise LLC</footer>
-  </main>
-</body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>roomwise. | Moving tote rentals</title>
+<link rel="stylesheet" href="/home/style.css">
+<header><a href="#home"><img src="/brand/roomwise.svg" alt="roomwise. pack by room. that’s wise."></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main">
+<a href="#home">Home</a><a href="#rentals">Tote Rentals</a><a href="#cleaning">Cleaning</a><a href="#guide">How It Works</a><a href="#realtors">Realtors</a><a href="#faqs">FAQs</a><a href="#book">Request Dates</a>
+</nav></header>
+<main>
+<div class="hero" id="home">
+<h1>moving is complicated.<br>packing shouldn't be</h1>
+<p>Reusable, color-coded moving totes and professional move-in and move-out cleaning. A wiser way to move.</p>
+<div class="actions">
+<a href="#rentals">find package</a>
+<a href="#guide" id="how">how it works</a>
+</div>
+<div id="lineup" aria-hidden="true"></div>
+</div>
+<section hidden id="guide" aria-labelledby="guide-title">
+<h2 id="guide-title">a starter move, from start to finish</h2>
+<p class="intro">Moving doesn’t have to mean cardboard boxes, endless packing tape, and wondering where everything belongs. We make packing, moving, and unpacking simpler with reusable, color-coded moving totes delivered directly to your door.</p>
+<ol class="move-steps" role="list">
+<li>
+<h3>choose your package</h3>
+<p>Choose a <a href="#rentals">rental package</a> based on the number of rooms you’re moving. Adjust your tote count, add smaller book totes, and select your preferred delivery and pickup dates.</p>
+</li>
+<li>
+<h3>make it yours</h3>
+<p>Assign a color to each room in your new home. We’ll prepare your personalized roomwise. room key, matching room signs, and tote labels so everyone knows exactly where everything belongs.</p>
+<figure class="room-example">
+<figcaption>every color has a place</figcaption>
+<p>This sample shows how to match lids to rooms. Your color choices depend on availability.</p>
+<ul id="rooms"></ul>
+</figure>
+</li>
+<li>
+<h3>we clean. we inspect. we prepare.</h3>
+<p>Before every rental, we thoroughly clean each tote inside and out, sanitize it, let it dry, and inspect it for damage. We pay special attention to lids, handles, and other frequently touched surfaces. Then we count your totes, organize them by color, and prepare your order for delivery.</p>
+</li>
+<li>
+<h3>delivered to your door</h3>
+<p>On your scheduled delivery date, we bring the empty totes to your current home. They arrive nested for compact storage, along with your room key, labels, signs, and any accessories you selected.</p>
+</li>
+<li>
+<h3>pack by room</h3>
+<p>Use your room key to match each room’s belongings to the right lid color. Pack books and heavier items in the smaller totes and everyday household items in the standard totes. No cardboard boxes to assemble. No packing tape.</p>
+</li>
+<li>
+<h3>move without the guesswork</h3>
+<p>Put the matching room signs on the doorways of your new home and share your room key with your movers, friends, or family. They can match each lid to a sign and take the tote straight to its room.</p>
+<p><b>We provide the totes. You or your chosen moving company transport your belongings.</b></p>
+</li>
+<li>
+<h3>unpack at your own pace</h3>
+<p>Your <b>14-day rental</b> covers packing, moving, and unpacking. If you need more time, extensions are available as inventory allows. Once you’ve unpacked, there’s no mountain of cardboard to break down or dispose of.</p>
+</li>
+<li>
+<h3>we take care of the rest</h3>
+<p>Empty your totes and nest them together. We’ll collect them from your new home on your scheduled pickup date. We clean, sanitize, and inspect every returned tote before its next rental.</p>
+</li>
+</ol>
+<section class="promise" aria-labelledby="promise-title">
+<h2 id="promise-title">our clean tote promise</h2>
+<p>previously rented. freshly prepared.</p>
+<ol>
+<li><h3>inspect</h3><p>We check every tote and lid for cracks, other damage, stains, and anything left inside. We discard damaged totes and lids.</p></li>
+<li><h3>clean</h3><p>We remove debris and wash every surface of the totes and lids, inside and out.</p></li>
+<li><h3>sanitize</h3><p>We apply a sanitizer suitable for the surface and follow the label instructions, including the full contact time.</p></li>
+<li><h3>dry</h3><p>We let the totes and lids dry completely before stacking them.</p></li>
+<li><h3>prepare</h3><p>We organize clean totes and lids and store them separately from returns awaiting cleaning.</p></li>
+</ol>
+</section>
+<div class="actions"><a href="#rentals">find package</a></div>
+</section>
+<div id="rentals" hidden><h2>packages &amp; pricing</h2>
+<p class="intro">Every package includes reusable 27-gallon totes with color-coded lids.</p>
+<div id="packages" role="group" aria-label="Rental packages"></div>
+<section class="specs" aria-labelledby="spec-title">
+<div id="spec-art" aria-hidden="true"></div>
+<div>
+<h2 id="spec-title">tote specifications</h2>
+<p>HDX 27-gallon tote with a black base, built-in handles and a color-coded lid. Stack them when packed and nest them when empty.</p>
+<dl>
+<div><dt>Outside at the rim</dt><dd>28.6″ × 19.6″ × 15.2″</dd></div>
+<div><dt>Inside at the base</dt><dd>23″ × 14″ × 14.3″</dd></div>
+<div><dt>Rated capacity</dt><dd>75 lb per tote</dd></div>
+</dl>
+<small>Approximate length × width × height. Pack only what you can lift comfortably.</small>
+</div>
+</section>
+<section aria-labelledby="compare">
+<div class="comparison"><h2 id="compare">Cardboard or totes?</h2>
+<label>Home size <select id="bedrooms">
+<option value="0">Studio or small apartment</option><option value="1" selected>1 bedroom</option><option value="2">2 bedrooms</option>
+<option value="3">3 bedrooms</option><option value="4">4 bedrooms</option><option value="5">Large home (7+ rooms)</option>
+</select></label></div>
+<div id="prices" aria-live="polite"></div>
+<details><summary>How we estimate box and tape costs</summary>
+<p id="breakdown"></p>
+<p>We use <a href="https://www.moving.com/tips/the-ultimate-guide-to-moving-box-sizes/">Moving.com’s box counts</a> and <a href="https://www.uhaul.com/MovingSupplies/Boxes/Standard-Sized-Moving-Boxes/Medium-Moving-Box/?bundle=true&amp;id=2793">U-Haul’s medium box price</a> of $39.80 per 20, plus $2.39 per extra box.</p>
+<p>We budget one <a href="https://www.uhaul.com/MovingSupplies/Tape/Packaging-Mailing-Tape/?id=3028">$5.99 roll of packing tape</a> per 25 boxes, based on <a href="https://www.uhaul.com/MovingSupplies/Tape/Packaging-Mailing-Tape-%28Two-55-yd-rolls-w-Dispenser%29/?id=613">U-Haul’s estimate of 20–30 boxes per roll</a>. We round up to whole rolls and show the combined cost to the nearest dollar.</p>
+<p>Actual costs depend on location, box sizes and how much you pack. Boxes and totes can hold different amounts. Estimates exclude tax, delivery and cleaning.</p></details>
+</section>
+<section class="benefits" aria-labelledby="why-totes">
+<h2 id="why-totes">Why choose totes?</h2>
+<p>Cardboard can cost less up front. With totes, you can skip building boxes, follow the lid colors as you unpack, and return the empties when you’re done.</p>
+<table aria-labelledby="why-totes">
+<thead><tr><th scope="col">Moving features</th><th scope="col">Standard boxes</th><th scope="col">roomwise. totes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ready to pack without assembly</th><td><span class="dash" role="img" aria-label="No">—</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">Closes without packing tape</th><td><span class="dash" role="img" aria-label="No">—</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">Color-coded by room</th><td><span class="dash" role="img" aria-label="No">—</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">Can be stacked when packed</th><td><span class="tick" role="img" aria-label="Yes">✓</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">Nests when empty</th><td><span class="dash" role="img" aria-label="No">—</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">No boxes to break down or recycle</th><td><span class="dash" role="img" aria-label="No">—</span></td><td><span class="tick" role="img" aria-label="Yes">✓</span></td></tr>
+<tr><th scope="row">Yours to keep after the move</th><td><span class="tick" role="img" aria-label="Yes">✓</span></td><td><span class="dash" role="img" aria-label="No">—</span></td></tr>
+</tbody>
+</table>
+</section>
+<label class="clean"><input type="checkbox" id="clean"><span><b>Include cleaning in my quote</b><small>Optional service, priced separately.</small></span>
+<svg viewBox="0 0 52 48" width="46" fill="none" stroke="#14797b" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M22 9Q24 26 40 28Q24 30 22 46Q20 30 4 28Q20 26 22 9Z M39 1Q40 11 49 12Q40 13 39 22Q38 13 29 12Q38 11 39 1Z"/></svg></label>
+<div class="actions"><a href="#book">Request Dates</a></div>
+</div>
+<section class="page" id="cleaning" hidden>
+<h2>move‑in &amp; move‑out cleaning</h2>
+<p>Prices are based on the size of the home and apply to one cleaning.</p>
+<table class="clean-rates">
+<thead><tr><th scope="col">Home size</th><th scope="col">Price per cleaning</th></tr></thead>
+<tbody id="rate-list"></tbody>
+</table>
+<h3>what’s included in every cleaning</h3>
+<ul class="included">
+<li>Kitchen surfaces and countertops</li>
+<li>Cabinet interiors and exteriors</li>
+<li>Complete bathroom cleaning</li>
+<li>Baseboards and trim</li>
+<li>Interior doors and doorframes</li>
+<li>Accessible light fixtures and ceiling fans</li>
+<li>Windowsills</li>
+<li>Interior window glass</li>
+<li>Vacuuming and mopping</li>
+<li>General dusting and surface cleaning</li>
+</ul>
+</section>
+<section class="page" id="realtors" hidden>
+<h2>you handle the closing.<br>we’ll handle the details.</h2>
+<p>Give your clients a smarter moving experience with color-coded tote rentals and professional move-in and move-out cleaning from roomwise.</p>
+<section class="partners" aria-labelledby="partner-title">
+<h3 id="partner-title">why partner with roomwise.</h3>
+<ul>
+<li><h4>Elevate your clients’ experience</h4>
+<p>Give your clients practical help during one of life’s most stressful transitions. Making their move easier gives them another reason to recommend you.</p></li>
+<li><h4>Save yourself time</h4>
+<p>Skip the search for a cleaning company and packing supplies every time a client asks for a recommendation. We bring tote rentals and professional cleaning together under one roof.</p></li>
+<li><h4>Prepare properties for handover</h4>
+<p>Move-out cleaning helps sellers get their home ready for the next owner. Move-in cleaning gives buyers a fresh start before they unpack.</p></li>
+<li><h4>Give a closing gift that matters</h4>
+<p>Instead of another bottle of wine or a personalized cutting board, give your clients a simpler move with a tote rental or professional cleaning.</p></li>
+<li><h4>Work around closing schedules</h4>
+<p>Coordinate tote delivery, pickup, and cleaning around your clients’ moving dates. If a closing date changes, we’ll work with you to reschedule, subject to availability.</p></li>
+<li><h4>Always have a direct point of contact</h4>
+<p>Work directly with the owner of a locally owned York County business. You’ll know who to call for updates, who’s coordinating the details, and who’s accountable for following through.</p></li>
+<li><h4>Offer a more sustainable moving option</h4>
+<p>Your clients can skip disposable cardboard boxes for everything they pack in our reusable totes.</p></li>
+</ul>
+</section>
+<section class="partner-commitment" aria-labelledby="commitment-title">
+<h3 id="commitment-title">Your clients. Your reputation. Our responsibility.</h3>
+<p>We understand that when you recommend a business, you’re putting your own reputation behind that recommendation. That’s why roomwise is committed to clear communication, transparent pricing, clean equipment, and dependable service.</p>
+<p><b>No partnership fees. No minimum referrals. No obligation.</b><br>Just a trusted local resource whenever your clients need us.</p>
+</section>
+<form id="realtor-contact" method="post">
+<label hidden aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+<h3>let’s work together</h3>
+<div class="contact-fields">
+<label>Full name<input name="fullName" autocomplete="name" required></label>
+<label>Brokerage<input name="brokerage" autocomplete="organization"></label>
+<label>Email address<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+</div>
+<fieldset>
+<legend>How can we help?</legend>
+<small>Select all that apply.</small>
+<label><input type="checkbox" name="help" value="Refer a client">Refer a client</label>
+<label><input type="checkbox" name="help" value="Arrange a closing gift">Arrange a closing gift</label>
+<label><input type="checkbox" name="help" value="Request marketing materials">Request marketing materials</label>
+<label><input type="checkbox" name="help" value="Schedule services for an upcoming closing">Schedule services for an upcoming closing</label>
+<label><input type="checkbox" name="help" value="Discuss an ongoing partnership">Discuss an ongoing partnership</label>
+</fieldset>
+<label>Additional details<textarea name="details" maxlength="3000" rows="4"></textarea></label>
+<small>Full name and email are required. You can review your inquiry before sending.</small>
+<button type="submit">Review inquiry</button>
+</form>
+<dialog id="realtor-review" aria-labelledby="review-title">
+<h3 id="review-title">Your inquiry</h3>
+<p id="inquiry-text"></p>
+<div class="send-status" role="status"></div>
+<div class="send-actions"><button type="button" class="send">Send inquiry</button>
+<button type="button" class="edit">Edit inquiry</button></div>
+</dialog>
+</section>
+<section class="page" id="faqs" hidden>
+<h2>everything you need to know about moving wisely.</h2>
+<div class="faq-topics" role="group" aria-label="Jump to a topic">
+<a href="#faqs-totes">Totes</a>
+<a href="#faqs-delivery">Delivery &amp; pickup</a>
+<a href="#faqs-rental">Rental periods</a>
+<a href="#faqs-care">Cleanliness &amp; sustainability</a>
+<a href="#faqs-clean">Professional cleaning</a>
+<a href="#faqs-partners">Realtors &amp; partnerships</a>
+</div>
+<section class="faq-group" aria-labelledby="faqs-totes"><h3 id="faqs-totes" tabindex="-1">Totes</h3>
+<details><summary>What’s included in my rental?</summary><p>Your 14-day rental includes totes, lids, dollies, a personalized room key, matching room signs, and tote labels. Delivery and pickup are included within 30 miles of York, PA.</p></details>
+<details><summary>What size are the totes?</summary><p>Our standard 27-gallon totes measure about 28.6″ long, 19.6″ wide, and 15.2″ high. Our 14-gallon book totes are nearly the same length and width but about 5″ shorter, so you can pack heavy items in smaller loads.</p></details>
+<details><summary>How big are the book totes, and what do they cost?</summary><p>Add a 14-gallon HDX book tote for $2. Each measures approximately 28.5″ × 19.6″ × 10.3″ on the outside. The interior measures about 22.8″ × 13.8″ at the base and 9.9″ high.</p></details>
+<details><summary>How many totes do I need?</summary><p>Count the rooms you’re packing, including spaces like the kitchen and living room. Start with 20 totes for two rooms, 40 for three, 50 for four, 60 for five, 80 for six, or 100 for seven or more. Adjust for how much you own. <a href="#rentals">Compare packages and prices</a>.</p></details>
+<details><summary>Can I choose my own lid colors?</summary><p>Yes. You choose which color goes with each room. You can request yellow, red, orchid pink, blue atoll, navy, versatile green, or army green lids for our standard black HDX totes. Colors depend on availability for your dates.</p></details>
+<details><summary>What if I have more rooms than colors?</summary><p>Pair each color with a room name or number. For example, use red lids for both bedrooms, then mark the labels and door signs “Bedroom 1” and “Bedroom 2.”</p></details>
+<details><summary>Are the totes waterproof?</summary><p>Treat them as non-waterproof. Keep them out of the rain and use a separate waterproof bag for anything that needs to stay dry.</p></details>
+<details><summary>Do I need packing tape?</summary><p>No. The lids close without tape. You’ll still want to wrap fragile items to protect them during the move.</p></details>
+<details><summary>Can I rent additional totes?</summary><p>Yes. Add standard 27-gallon totes for $3 each or 14-gallon book totes for $2 each. Tell us how many of each you’d like with your package.</p></details>
+<details><summary>Do you provide dollies?</summary><p>Yes. Dollies are included in your rental. Each additional dolly is $10.</p></details>
+</section>
+<section class="faq-group" aria-labelledby="faqs-delivery"><h3 id="faqs-delivery" tabindex="-1">Delivery &amp; pickup</h3>
+<details><summary>Where do you deliver?</summary><p>Our standard service area covers a 30-mile radius around York, Pennsylvania. We also deliver and pick up outside that area for an additional mileage fee.</p></details>
+<details><summary>How much do delivery and pickup cost?</summary><p>Both are included within 30 miles of York, PA. Outside that radius, we charge $3 per additional road mile for each trip. For example, if delivery is 5 road miles beyond our service area and pickup is within it, the total mileage fee is $15.</p></details>
+<details><summary>How far ahead should I reserve my totes?</summary><p>We recommend booking at least 14 days before your preferred delivery date. Choose a delivery day that leaves enough time to pack and unpack within your 14-day rental.</p></details>
+<details><summary>Do I need to be home for delivery or pickup?</summary><p>No. Let us know where to leave or collect the totes and how to access the property if you’ll be away.</p></details>
+<details><summary>Will you carry totes upstairs?</summary><p>Yes, we carry empty totes upstairs in apartment buildings. Please share your floor and any building access instructions when you book.</p></details>
+<details><summary>Are the totes delivered assembled?</summary><p>Yes. The empty totes arrive nested inside one another to save space. Separate them, match the lids to your room key, and start packing.</p></details>
+<details><summary>Do you move my belongings?</summary><p>No. We deliver and collect empty totes. You or your moving company transport your packed belongings.</p></details>
+<details><summary>How should I prepare for pickup?</summary><p>Check each tote for belongings, empty it, and nest it inside another tote. Gather the lids and any rented accessories at the agreed pickup spot in your new home.</p></details>
+</section>
+<section class="faq-group" aria-labelledby="faqs-rental"><h3 id="faqs-rental" tabindex="-1">Rental periods</h3>
+<details><summary>How long can I keep the totes?</summary><p>The standard rental period is 14 days, including time to pack, move, and unpack.</p></details>
+<details><summary>What if I need more time?</summary><p>Extensions are available as inventory allows. The cost is $0.15 per tote per extra day or $0.75 per tote for a full week. For 20 totes, that’s $3 per day or $15 per week.</p></details>
+<details><summary>What if my closing date changes?</summary><p>Contact us as soon as you know your new dates. We’ll work with you to adjust the schedule and add any extra rental days to your invoice.</p></details>
+<details><summary>What if a tote, lid, or dolly is lost or damaged?</summary><p>Let us know which items are missing or damaged. Replacement fees depend on the item.</p><ul><li>Standard tote base only — $20</li><li>Book tote base only — $15</li><li>Lid only — $10</li><li>Standard tote with lid — $25</li><li>Book tote with lid — $20</li><li>Moving dolly — $40</li></ul><p>For a complete tote, the listed price includes the lid.</p></details>
+<details><summary>What can’t I pack in the totes?</summary><p>Please keep illegal substances, live animals, medical waste, moldy belongings, and hot items such as ashes or embers out of the totes.</p></details>
+<details><summary>Can I cancel my reservation?</summary><p>Yes. Your refund depends on how much notice you give before the scheduled service.</p><ul><li>72 hours or more — full refund, no fee</li><li>48 to under 72 hours — 75% refund</li><li>24 to under 48 hours — 50% refund</li><li>Less than 24 hours — no refund</li></ul><p>No-shows and inaccessible properties are nonrefundable. You don’t need to be home for tote delivery or pickup as long as we can access the agreed spot.</p></details>
+<details><summary>When is payment due?</summary><p>Tote rentals are paid in full at booking. For professional cleaning, 50% is due at signing and the remaining 50% is due when the cleaning is complete.</p></details>
+</section>
+<section class="faq-group" aria-labelledby="faqs-care"><h3 id="faqs-care" tabindex="-1">Cleanliness &amp; sustainability</h3>
+<details><summary>Are the totes cleaned between customers?</summary><p>Yes. We inspect, wash, sanitize, and completely dry every tote and lid before the next rental. We store clean inventory separately from returns awaiting cleaning.</p></details>
+<details><summary>How do you sanitize the totes?</summary><p>After washing the inside and outside, we apply a suitable surface sanitizer according to its label, including the full contact time. We pay special attention to handles, lids, and other frequently touched areas.</p></details>
+<details><summary>Do I need to clean or sanitize the totes before pickup?</summary><p>No. Just empty the totes, nest them together, and gather the lids. We handle routine cleaning and sanitizing after pickup.</p></details>
+<details><summary>Are there extra cleaning or removal fees?</summary><p>We charge $10 per tote for excessive tape, dirt, mud, sticky residue, grease, food residue, liquid spills, or persistent odors. Personal belongings or trash left behind incur a separate $25 fee per affected order.</p></details>
+<details><summary>What happens to damaged totes?</summary><p>We check each tote and lid for cracks and other damage. We discard damaged items so they won’t go out with another order.</p></details>
+<details><summary>Why use reusable totes?</summary><p>They’re ready to pack, close without tape, and can be used on multiple moves. For the items you pack in totes, you can skip buying and breaking down disposable boxes.</p></details>
+</section>
+<section class="faq-group" aria-labelledby="faqs-clean"><h3 id="faqs-clean" tabindex="-1">Professional cleaning</h3>
+<details><summary>What types of cleaning do you offer?</summary><p>We offer professional move-in and move-out cleaning. You can request either service or both.</p></details>
+<details><summary>What’s included in a cleaning?</summary><p>We clean kitchen surfaces, cabinets inside and out, bathrooms, trim, doors, accessible light fixtures and fans, windowsills, and interior window glass. We also dust, vacuum, and mop. See the <a href="#cleaning">full cleaning checklist</a>.</p></details>
+<details><summary>Is appliance cleaning included?</summary><p>Appliance interiors are separate add-ons. A single oven is $75, a refrigerator is $60, and a standalone freezer is $40. Add a single oven and refrigerator together for $120.</p></details>
+<details><summary>How much does cleaning cost?</summary><p>Prices range from $349 for up to 1,000 sq ft to $649 for 3,001–3,500 sq ft, per cleaning. Homes over 3,500 sq ft need a custom quote. <a href="#cleaning">See all seven pricing tiers</a>.</p></details>
+<details><summary>Does my home need to be empty?</summary><p>Yes. Please remove all furniture and personal belongings before your move-in or move-out cleaning so we can reach every area on the checklist.</p></details>
+<details><summary>Do you bring your own cleaning supplies?</summary><p>Yes. We bring all the supplies and equipment needed for your cleaning, including Blueland and Branch Basics products and a professional steam cleaner.</p></details>
+<details><summary>Do utilities need to be on?</summary><p>Yes. Please make sure the electricity and running water are on throughout your cleaning appointment.</p></details>
+<details><summary>Do I need to be present during cleaning?</summary><p>No. We’ll arrange access with you in advance using the method you prefer.</p></details>
+<details><summary>Can I book cleaning without renting totes?</summary><p>Yes. On <a href="#book">Request Dates</a>, choose “No totes” and select move-in cleaning, move-out cleaning, or both.</p></details>
+<details><summary>What’s excluded from professional cleaning?</summary><p>We don’t remove mold, handle biohazards, clear excessive debris, or haul away waste. Please arrange for any necessary removal before your appointment.</p></details>
+</section>
+<section class="faq-group" aria-labelledby="faqs-partners"><h3 id="faqs-partners" tabindex="-1">Realtors &amp; partnerships</h3>
+<details><summary>Do you work directly with Realtors?</summary><p>Yes. You’ll work directly with the owner of our local York County business to coordinate services for your clients.</p></details>
+<details><summary>Is there a fee to become a partner?</summary><p>No. There are no partnership fees, minimum referrals, or ongoing obligations.</p></details>
+<details><summary>Can I give a closing gift?</summary><p>Yes. You can choose a gift certificate or prepay for a package. Select “Arrange a closing gift” on the <a href="#realtors">Realtors page</a> and tell us what would make your client’s move easier.</p></details>
+<details><summary>Do you offer a Realtor referral benefit?</summary><p>Yes. We offer a $25 referral benefit to the referring Realtor. Use the <a href="#realtors">Realtor inquiry form</a> to ask about the details.</p></details>
+<details><summary>Can I request brochures or marketing materials?</summary><p>Yes. Choose “Request marketing materials” on the <a href="#realtors">Realtors page</a> and describe the materials you’d like.</p></details>
+<details><summary>Can I coordinate cleaning before settlement?</summary><p>Yes, subject to availability. Choose “Schedule services for an upcoming closing” on the <a href="#realtors">Realtors page</a>. Include the settlement date, home size, and preferred cleaning dates.</p></details>
+</section>
+<a class="faq-top" href="#faqs">Back to FAQ topics</a>
+</section>
+<section class="page" id="book" hidden>
+<h2>request your dates</h2>
+<p>Tell us what you need and when. We’ll check tote availability and our cleaning schedule, then follow up with pricing and available dates.</p>
+<div class="notice"><b>We’ll confirm your dates personally.</b> This request doesn’t reserve a date or require payment.</div>
+<form id="request" method="post">
+<label hidden aria-hidden="true">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+<fieldset><legend>What do you need?</legend>
+<div class="pair">
+<label>Tote rental<select id="tier"><option value="">No totes</option></select></label>
+<label>Professional cleaning<select id="extra"><option>No cleaning</option><option>Move-in</option><option>Move-out</option><option>Both</option></select></label>
+</div>
+</fieldset>
+<fieldset id="rental-dates">
+<legend>Tote delivery &amp; pickup</legend>
+<small>Rentals include 14 days. We recommend requesting delivery at least two weeks in advance.</small>
+<div class="pair">
+<label>Preferred delivery<input type="date" id="delivery" required></label>
+<label>Preferred pickup<input type="date" id="pickup" required></label>
+<label>Delivery ZIP code<input id="origin" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></label>
+<label>Pickup ZIP code<input id="destination" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></label>
+</div>
+<label>Extra rental days<input type="number" id="days" min="0" step="1" value="0" inputmode="numeric" required></label>
+<small>Each tote costs $0.15 per extra day or $0.75 per full week. Changing extra days updates your pickup date. Extensions depend on availability.</small>
+</fieldset>
+<fieldset id="base-options">
+<legend>Choose your tote bases</legend>
+<small id="base-guide"></small>
+<div class="pair">
+<label>Standard bases · 27 gal<input type="number" id="standard" min="0" step="1" inputmode="numeric" required></label>
+<label>Book bases · 14 gal<input type="number" id="books" min="0" step="1" value="0" inputmode="numeric" required></label>
+</div>
+<h3>Additional totes</h3>
+<div class="pair">
+<label>Extra standard totes · $3 each<input type="number" id="more-standard" min="0" step="1" value="0" inputmode="numeric" required></label>
+<label>Extra book totes · $2 each<input type="number" id="more-books" min="0" step="1" value="0" inputmode="numeric" required></label>
+</div>
+<div class="notice" id="tote-summary" aria-live="polite"></div>
+</fieldset>
+<fieldset id="room-key">
+<legend>Your room key</legend>
+<small>Give each room a name and choose a lid color. You can reuse colors or leave rows blank if you’re still deciding. We’ll confirm availability for your dates.</small>
+<div id="assignments"></div>
+<button type="button" id="add-room">+ Add another room</button>
+</fieldset>
+<fieldset id="move-in" hidden disabled><legend>Move-in cleaning</legend>
+<label>New home size<select id="book-size" required></select></label>
+<div class="pair"><label>Preferred cleaning date<input id="in-date" type="date" required></label>
+<label>New home ZIP code<input id="in-zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></label></div>
+</fieldset>
+<fieldset id="move-out" hidden disabled><legend>Move-out cleaning</legend>
+<label>Current home size<select id="book-out" required></select></label>
+<div class="pair"><label>Preferred cleaning date<input id="out-date" type="date" required></label>
+<label>Current home ZIP code<input id="out-zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required></label></div>
+</fieldset>
+<fieldset><legend>How can we reach you?</legend>
+<label>Full name<input id="contact-name" autocomplete="name" required pattern=".*\S.*"></label>
+<div class="pair"><label>Email address<input id="contact-email" type="email" autocomplete="email" required></label>
+<label>Phone number (optional)<input id="contact-phone" type="tel" autocomplete="tel"></label></div>
+<label>Anything else? (optional)<textarea id="notes" maxlength="3000" rows="3" placeholder="Alternate dates, access instructions, or special requests"></textarea></label>
+</fieldset>
+<div class="estimate" id="estimate" aria-live="polite" aria-atomic="true"></div>
+<button id="quote" type="submit">Review request</button>
+<small class="preview-note">You can review your request before sending. No payment is required.</small>
+</form>
+</section>
+<dialog id="quote-review" aria-labelledby="request-title"><h2 id="request-title">Review your request</h2><p id="summary"></p><div class="estimate" id="review-estimate"></div><div class="send-status" role="status"></div>
+<div class="send-actions"><button type="button" class="send">Send request</button>
+<button type="button" class="edit">Edit request</button></div></dialog>
+</main>
+<script type="module" src="/home/home.js"></script>
 </html>
