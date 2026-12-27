@@ -23,8 +23,8 @@ export const rates = [
 ];
 export const services = [
   ['Single oven interior', 75], ['Refrigerator interior', 60],
-  ['Standalone freezer interior', 40], ['Garage sweep', null],
-  ['Basement sweep', null]
+  ['Standalone freezer interior', 40], ['Garage sweep', 25],
+  ['Basement sweep', 25]
 ];
 export function toteFees(plusRegular,plusSmall,total,d){
   return {added:300*plusRegular + 200*plusSmall, extension:total*(Math.floor(d/7)*75 + (d%7)*15)};

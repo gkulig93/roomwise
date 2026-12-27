@@ -14,8 +14,16 @@ test('server recomputes bundled pricing and reports room assignments',()=>{
 });
 test('cleaning only and custom prices',()=>{
  const details=prepare({...quote,rental:null,cleaning:[{...quote.cleaning[0],size:6,extras:[3]}]}).details;
- assert.match(details,/Garage sweep · Custom quote/);
- assert.doesNotMatch(details,/tote|\$/i);
+ assert.match(details,/Garage sweep · \$25.00/);
+ assert.match(details,/Estimated subtotal · \$25.00/);
+ assert.doesNotMatch(details,/tote/i);
+});
+test('garage and basement sweeps each add $25 per home',()=>{
+ const cleaning=['in','out'].map(type=>({...quote.cleaning[0],type,extras:[3,4]}));
+ const {details}=prepare({...quote,rental:null,cleaning});
+ assert.equal(details.match(/Garage sweep · \$25\.00/g).length,2);
+ assert.equal(details.match(/Basement sweep · \$25\.00/g).length,2);
+ assert.match(details,/Estimated total · \$798\.00/);
 });
 test('invalid requests are rejected',()=>{
  for(const edit of [{website:'spam'},{contact:{...contact,email:'a@b.com\nb@a.com'}},{rental:{...quote.rental,books:70}},{rental:null,cleaning:[]},{rental:{...quote.rental,days:0}}])assert.throws(()=>prepare({...quote,...edit}));
